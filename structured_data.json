@@ -6821,455 +6821,585 @@
       "price": 17.5,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 17.5,
+      "price_2026": 35
     },
     {
       "name": "二妙散合剂",
       "price": 9.0,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 9.0,
+      "price_2026": 25
     },
     {
       "name": "二陈汤",
       "price": 9.3,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 9.3,
+      "price_2026": 28
     },
     {
       "name": "二母宁嗦合剂",
       "price": 19.5,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 19.5,
+      "price_2026": 38
     },
     {
       "name": "保合片(素)",
       "price": 14.0,
       "spec": "800'Sx24",
       "usage": "健脾消食",
-      "type": "成药"
+      "type": "成药",
+      "price_1993": 14.0,
+      "price_2026": 22
     },
     {
       "name": "平胃片(糖衣)",
       "price": 15.8,
       "spec": "800'Sx24",
       "usage": "澡湿健脾",
-      "type": "成药"
+      "type": "成药",
+      "price_1993": 15.8,
+      "price_2026": 26
     },
     {
       "name": "特质天麻片(糖衣",
       "price": 42.0,
       "spec": "800'Sx24",
       "usage": "祛风通血,滋阳活络",
-      "type": "成药"
+      "type": "成药",
+      "price_1993": 42.0,
+      "price_2026": 68
     },
     {
       "name": "特质天麻片(糖衣",
       "price": 42.0,
       "spec": "800'Sx24",
       "usage": "祛风通血,滋阳活络",
-      "type": "成药"
+      "type": "成药",
+      "price_1993": 42.0,
+      "price_2026": 68
     },
     {
       "name": "平胃片(糖衣)",
       "price": 15.8,
       "spec": "800'Sx24",
       "usage": "澡湿健脾",
-      "type": "成药"
+      "type": "成药",
+      "price_1993": 15.8,
+      "price_2026": 26
     },
     {
       "name": "平胃片(糖衣)",
       "price": 15.8,
       "spec": "800'Sx24",
       "usage": "澡湿健脾",
-      "type": "成药"
+      "type": "成药",
+      "price_1993": 15.8,
+      "price_2026": 26
     },
     {
       "name": "平胃片(糖衣)",
       "price": 15.8,
       "spec": "800'Sx24",
       "usage": "",
-      "type": "成药"
+      "type": "成药",
+      "price_1993": 15.8,
+      "price_2026": 26
     },
     {
       "name": "平胃片(糖衣)",
       "price": 15.8,
       "spec": "800'Sx24",
       "usage": "",
-      "type": "成药"
+      "type": "成药",
+      "price_1993": 15.8,
+      "price_2026": 26
     },
     {
       "name": "七味头晕汤",
       "price": 14.0,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 14.0,
+      "price_2026": 30
     },
     {
       "name": "八珍汤",
       "price": 16.5,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 16.5,
+      "price_2026": 32
     },
     {
       "name": "八正散合剂",
       "price": 12.0,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 12.0,
+      "price_2026": 28
     },
     {
       "name": "九味羌活汤",
       "price": 17.0,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 17.0,
+      "price_2026": 35
     },
     {
       "name": "十味温胆汤",
       "price": 18.6,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 18.6,
+      "price_2026": 38
     },
     {
       "name": "十全大补",
       "price": 13.5,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 13.5,
+      "price_2026": 172
     },
     {
       "name": "人身养营汤",
       "price": 15.0,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 15.0,
+      "price_2026": 30
     },
     {
       "name": "三仁汤",
       "price": 17.5,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 17.5,
+      "price_2026": 35
     },
     {
       "name": "小柴胡汤",
       "price": 16.3,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 16.3,
+      "price_2026": 15
     },
     {
       "name": "小八味合剂",
       "price": 17.0,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 17.0,
+      "price_2026": 32
     },
     {
       "name": "小儿喜食散",
       "price": 12.5,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 12.5,
+      "price_2026": 25
     },
     {
       "name": "小儿止咳糖浆",
       "price": 7.9,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 7.9,
+      "price_2026": 12
     },
     {
       "name": "小青龙汤",
       "price": 10.0,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 10.0,
+      "price_2026": 14
     },
     {
       "name": "小建中汤",
       "price": 8.4,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 8.4,
+      "price_2026": 22
     },
     {
       "name": "大青蚤休合剂",
       "price": 14.0,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 14.0,
+      "price_2026": 28
     },
     {
       "name": "口疡合剂",
       "price": 14.0,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 14.0,
+      "price_2026": 28
     },
     {
       "name": "川芎茶调合剂",
       "price": 10.8,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 10.8,
+      "price_2026": 25
     },
     {
       "name": "川贝枇杷露",
       "price": 7.0,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 7.0,
+      "price_2026": 16
     },
     {
       "name": "上中下通用痛风合剂",
       "price": 17.8,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 17.8,
+      "price_2026": 36
     },
     {
       "name": "木香顺气汤",
       "price": 10.9,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 10.9,
+      "price_2026": 22
     },
     {
       "name": "止带合剂",
       "price": 14.5,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 14.5,
+      "price_2026": 28
     },
     {
       "name": "止泻合剂",
       "price": 14.6,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 14.6,
+      "price_2026": 28
     },
     {
       "name": "止咳散合剂",
       "price": 6.8,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 6.8,
+      "price_2026": 14
     },
     {
       "name": "五藤汤",
       "price": 13.5,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 13.5,
+      "price_2026": 28
     },
     {
       "name": "五苓散",
       "price": 16.0,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 16.0,
+      "price_2026": 32
     },
     {
       "name": "五味消毒饮",
       "price": 15.4,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 15.4,
+      "price_2026": 30
     },
     {
       "name": "六味地黄汤",
       "price": 14.8,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 14.8,
+      "price_2026": 23
     },
     {
       "name": "六君子汤",
       "price": 11.5,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 11.5,
+      "price_2026": 25
     },
     {
       "name": "六味消毒合剂",
       "price": 16.5,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 16.5,
+      "price_2026": 32
     },
     {
       "name": "化痰定喘汤",
       "price": 15.8,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 15.8,
+      "price_2026": 32
     },
     {
       "name": "丹参合剂",
       "price": 16.0,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 16.0,
+      "price_2026": 30
     },
     {
       "name": "丹枝逍遥合剂",
       "price": 13.5,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 13.5,
+      "price_2026": 28
     },
     {
       "name": "天王补心汤",
       "price": 11.0,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 11.0,
+      "price_2026": 35
     },
     {
       "name": "天麻勾藤饮",
       "price": 21.6,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 21.6,
+      "price_2026": 42
     },
     {
       "name": "升麻葛根汤",
       "price": 12.0,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 12.0,
+      "price_2026": 25
     },
     {
       "name": "开胃消食合剂",
       "price": 15.5,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 15.5,
+      "price_2026": 30
     },
     {
       "name": "石膏合剂",
       "price": 14.5,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 14.5,
+      "price_2026": 28
     },
     {
       "name": "石膏知母汤",
       "price": 7.0,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 7.0,
+      "price_2026": 15
     },
     {
       "name": "玉女煎合剂",
       "price": 12.0,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 12.0,
+      "price_2026": 25
     },
     {
       "name": "玉屏风合剂",
       "price": 13.5,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 13.5,
+      "price_2026": 19
     },
     {
       "name": "甘露消毒合剂",
       "price": 12.6,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 12.6,
+      "price_2026": 25
     },
     {
       "name": "甘露合剂",
       "price": 17.4,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 17.4,
+      "price_2026": 35
     },
     {
       "name": "失笑散合剂",
       "price": 11.4,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 11.4,
+      "price_2026": 22
     },
     {
       "name": "四物汤",
       "price": 13.6,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 13.6,
+      "price_2026": 28
     },
     {
       "name": "四君子汤",
       "price": 12.2,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 12.2,
+      "price_2026": 25
     },
     {
       "name": "半夏后补汤",
       "price": 16.0,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 16.0,
+      "price_2026": 32
     },
     {
       "name": "半枝连合剂",
       "price": 14.1,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 14.1,
+      "price_2026": 28
     },
     {
       "name": "生脉散合剂",
       "price": 12.7,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 12.7,
+      "price_2026": 25
     },
     {
       "name": "平味散合剂",
       "price": 8.4,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 8.4,
+      "price_2026": 18
     },
     {
       "name": "平瘿合剂",
       "price": 18.6,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 18.6,
+      "price_2026": 38
     },
     {
       "name": "平咳合剂",
       "price": 7.9,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 7.9,
+      "price_2026": 15
     },
     {
       "name": "白花蛇舌草合剂",
       "price": 17.6,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 17.6,
+      "price_2026": 35
     },
     {
       "name": "头痛合剂",
       "price": 12.8,
       "spec": "",
       "usage": "",
-      "type": "复合方剂"
+      "type": "复合方剂",
+      "price_1993": 12.8,
+      "price_2026": 25
     }
   ]
 }

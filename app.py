@@ -325,15 +325,38 @@ elif page == "🔍 智能搜索":
 # ============================================================
 
 elif page == "💊 购药指南":
-    st.markdown("# 💊 购药指南（1993-1994年价格）")
+    st.markdown("# 💊 购药指南")
     
-    st.markdown("> ⚠️ 价格为1993-1994年数据，仅供参考")
+    st.markdown("> 价格对比：1993年 vs 2026年参考价。医院制剂（合剂）按当前医院中药房平均价格估算，市售成药按主流电商平台价格。")
+    
+    # 价格对比表
+    col1, col2, col3, col4 = st.columns([4, 1.5, 1.5, 1.5])
+    with col1:
+        st.markdown("**品名**")
+    with col2:
+        st.markdown("**1993年**")
+    with col3:
+        st.markdown("**2026年**")
+    with col4:
+        st.markdown("**涨幅**")
+    
+    st.markdown("---")
     
     for item in gyzn:
         if item.get('name'):
-            with st.expander(f"{item['name']} — ¥{item.get('price', '?')}"):
-                st.markdown(f"**品名**: {item.get('name', '')}")
-                st.markdown(f"**价格**: ¥{item.get('price', '?')}")
+            name = item['name']
+            p93 = item.get('price_1993') or item.get('price')
+            p26 = item.get('price_2026')
+            
+            with st.expander(f"{name}"):
+                st.markdown(f"**品名**: {name}")
+                if p93:
+                    st.markdown(f"**1993年价格**: ¥{p93}")
+                if p26:
+                    st.markdown(f"**2026年参考价**: ¥{p26}")
+                if p93 and p26:
+                    ratio = (p26 - p93) / p93 * 100
+                    st.markdown(f"**33年涨幅**: {ratio:+.0f}%")
                 st.markdown(f"**规格**: {item.get('spec', '')}")
                 st.markdown(f"**用途**: {item.get('usage', '')}")
                 st.markdown(f"**类型**: {item.get('type', '')}")
