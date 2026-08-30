@@ -203,7 +203,7 @@ if page == "🏠 首页":
     st.markdown("""
     > **"三十年前的方剂库，三十年后的科学注"**
     
-    1993年，徐德昌教授用FoxBase录入了420个中医方剂。
+    1993年，徐德昌教授用FoxBase录入了203个中医方剂。
     那时候没有AI，没有大数据，只有一行一行敲进去的信念。
     
     三十年后，我们用脑科学重新解释古方的机理，
@@ -426,7 +426,7 @@ elif page == "ℹ️ 关于":
     ### 📜 项目背景
     
     **1993-1994年**，徐德昌教授与赵崇学教授用FoxBase开发了中医方剂数据库，
-    录入了420个方剂、42个常见病症选方、60种中成药购药指南。
+    录入了203个方剂全文、41个常见病症选方、60种中成药购药指南，共计18.5万字。
     
     **2026年**，我们用脑科学、植物学、心理学、道德经重新解读这个数据库。
     
@@ -452,5 +452,7 @@ elif page == "ℹ️ 关于":
     
     ### 📧 联系
     
-    GitHub: [dechang64/AI-for-TT-OPC](https://github.com/dechang64/AI-for-TT-OPC)
+    GitHub: [dechang64/huangdi-neijing](https://github.com/dechang64/huangdi-neijing)
+    
+    在线平台: [huangdi-neijing.streamlit.app](https://huangdi-neijing.streamlit.app/)
     """)
