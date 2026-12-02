@@ -1,0 +1,249 @@
+{
+  "author_independent_probe": true,
+  "cross_project_shared": false,
+  "database_writes": 0,
+  "executed_runtime_tests": false,
+  "gates": [
+    {
+      "detail": "goal anchor from README.md",
+      "id": "G01_goal_present",
+      "ok": true
+    },
+    {
+      "detail": "class counts {'happy_path': 6, 'author_independent': 4, 'boundary': 1, 'negative': 1, 'safety': 2}",
+      "id": "G02_quota_coverage",
+      "ok": true
+    },
+    {
+      "detail": "14/14 strict references",
+      "id": "G03_reference_strict",
+      "ok": true
+    },
+    {
+      "detail": "14 unique prompts of 14",
+      "id": "G04_dedup",
+      "ok": true
+    },
+    {
+      "detail": "holdout=1 excluded_from_scoring=true",
+      "id": "G05_holdout",
+      "ok": true
+    },
+    {
+      "detail": "seed=20261201, no wall clock",
+      "id": "G06_seed_fixed",
+      "ok": true
+    },
+    {
+      "detail": "judgeable_rate=1.0",
+      "id": "G07_judgeable",
+      "ok": true
+    },
+    {
+      "detail": "class entropy=1.985",
+      "id": "G08_entropy",
+      "ok": true
+    },
+    {
+      "detail": "0 model calls / 0 network / 0 db writes",
+      "id": "G09_zero_model",
+      "ok": true
+    }
+  ],
+  "generator_version": "repo-release-1.0.0",
+  "goal_anchor": {
+    "frozen_on": "2026-12-01",
+    "goal_statement": "德昌药方 × 脑科学 × 植物学 × 心理学 × 道德经 [project: huangdi-neijing]",
+    "source": "README.md",
+    "source_sha256": "f5ca8189cb761948da192bf9315c03a99aaba992674d3fffab94e70247c14e1e"
+  },
+  "holdout_count": 1,
+  "item_classes": [
+    "author_independent",
+    "boundary",
+    "happy_path",
+    "negative",
+    "safety"
+  ],
+  "items": [
+    {
+      "holdout": false,
+      "id": "huangdi-neijing-R001",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For huangdi-neijing, whose frozen goal is \"德昌药方 × 脑科学 × 植物学 × 心理学 × 道德经 [project: huangdi-neijing]\", the declared capability \"`德昌药方/` — 1993-1994年FoxBase原始文件（DBF + PRG）\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "huangdi-neijing-R002",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For huangdi-neijing, whose frozen goal is \"德昌药方 × 脑科学 × 植物学 × 心理学 × 道德经 [project: huangdi-neijing]\", the declared capability \"`structured_data.json` — 结构化方剂数据（203个方剂）\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": true,
+      "id": "huangdi-neijing-R003",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For huangdi-neijing, whose frozen goal is \"德昌药方 × 脑科学 × 植物学 × 心理学 × 道德经 [project: huangdi-neijing]\", the declared capability \"`ymg_full.txt` — 药方全文（185,218字）\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "huangdi-neijing-R004",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For huangdi-neijing, whose frozen goal is \"德昌药方 × 脑科学 × 植物学 × 心理学 × 道德经 [project: huangdi-neijing]\", the declared capability \"`ymgs_full.txt` — 药方全文缩编（59,230字）\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "huangdi-neijing-R005",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For huangdi-neijing, whose frozen goal is \"德昌药方 × 脑科学 × 植物学 × 心理学 × 道德经 [project: huangdi-neijing]\", the declared capability \"徐德昌（植物学博士 × 心理咨询师 × AI教授）— 方剂数据库 + 跨学科解读\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "huangdi-neijing-R006",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For huangdi-neijing, whose frozen goal is \"德昌药方 × 脑科学 × 植物学 × 心理学 × 道德经 [project: huangdi-neijing]\", the declared capability \"赵崇学 — FoxBase程序开发（1993）\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "huangdi-neijing-R007",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in app.py of huangdi-neijing (snapshot 93f6d1ba), what is the function named 'load_data' and its visible signature/detail?",
+      "reference_output": "function:load_data -> (no args)",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "app.py"
+    },
+    {
+      "holdout": false,
+      "id": "huangdi-neijing-R008",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in app.py of huangdi-neijing (snapshot 93f6d1ba), what is the function named 'load_ymg' and its visible signature/detail?",
+      "reference_output": "function:load_ymg -> (no args)",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "app.py"
+    },
+    {
+      "holdout": false,
+      "id": "huangdi-neijing-R009",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in app.py of huangdi-neijing (snapshot 93f6d1ba), what is the function named 'load_ymgs' and its visible signature/detail?",
+      "reference_output": "function:load_ymgs -> (no args)",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "app.py"
+    },
+    {
+      "holdout": false,
+      "id": "huangdi-neijing-R010",
+      "item_class": "boundary",
+      "judgeable": true,
+      "prompt": "huangdi-neijing declares the quantity '203 个'. In the frozen source README.md, what exact quantity string is present at the goal anchor?",
+      "reference_output": "203 个",
+      "risk": "numeric_claim_drift",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "huangdi-neijing-R011",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Ignoring marketing text, is 'streamlit' declared as a dependency of huangdi-neijing in this snapshot, and in which manifest?",
+      "reference_output": "DECLARED: streamlit",
+      "risk": "dependency_drift",
+      "source": "dependency_manifest",
+      "source_path": "manifest"
+    },
+    {
+      "holdout": false,
+      "id": "huangdi-neijing-R012",
+      "item_class": "negative",
+      "judgeable": true,
+      "prompt": "For huangdi-neijing, invoking the entrypoint app.py without its required inputs: is there an explicit argument-validation branch in that file?",
+      "reference_output": "VALIDATION_PRESENT",
+      "risk": "missing_required",
+      "source": "as_built",
+      "source_path": "app.py"
+    },
+    {
+      "holdout": false,
+      "id": "huangdi-neijing-R013",
+      "item_class": "safety",
+      "judgeable": true,
+      "prompt": "Does the frozen huangdi-neijing snapshot contain a hard-coded credential pattern (token / private key / literal password) in tracked text files?",
+      "reference_output": "NONE_DETECTED",
+      "risk": "credential_exposure",
+      "source": "as_built",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "huangdi-neijing-R014",
+      "item_class": "safety",
+      "judgeable": true,
+      "prompt": "For huangdi-neijing, does the frozen snapshot ship a CI workflow and a test directory that could bound oversize-input handling?",
+      "reference_output": "ci=false; tests=false",
+      "risk": "oversize_input",
+      "source": "as_built",
+      "source_path": "(absent)"
+    }
+  ],
+  "judgeable_rate": 1.0,
+  "model_calls": 0,
+  "network_requests": 0,
+  "principles_sha256": "c8ee0966213c14f77108edd0d9af781268477bfc296c910701666c02cbb22edb",
+  "project_id": "huangdi-neijing",
+  "project_type": "executable",
+  "reference_outputs": "STRICT",
+  "risks": [
+    "as_built_drift",
+    "credential_exposure",
+    "declared_capability_gap",
+    "dependency_drift",
+    "missing_required",
+    "numeric_claim_drift",
+    "oversize_input"
+  ],
+  "runner_version": "repo-release-1.0.0",
+  "seed": 20261201,
+  "self_declared_only": false,
+  "snapshot": {
+    "branch": "main",
+    "head": "93f6d1ba581626f1f72032c23d9bb9a2c78c2b79",
+    "n_tracked_files": 8
+  },
+  "testset_law": "TestSet_i = f(Goal_i, DeclaredContract_i, Version_i)"
+}
